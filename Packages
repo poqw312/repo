@@ -1704,6 +1704,22 @@ Author: Jond-ie
 Depiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.html
 Name: Triggr快捷手势-Roothide
 
+Package: com.johndie.triggr
+Version: 2.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Jond_ie
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
+Filename: debs/Triggr_2.1.0_Roothide.deb
+Size: 309880
+MD5sum: 7fa1db44090cd7b7b319df17c8045839
+SHA1: 19b4eba5b610ae96152b7c337c7496bb68c9e838
+SHA256: 31f84ecbda2e0902fc58a6c24918d454b9f17e8c226d4472193a178c1ad23ddb
+Section: Tweaks
+Description: 让任何按钮、手势或事件做任何你想做的事。 激活器，在Rootless和RootHide越狱中为iOS15-27重建：按钮、屏幕边缘、状态栏、手势、通话、音乐、Wi-Fi和一天中的时间，以及条件和序列。
+Author: Jond_ie
+Depiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.html
+Name: Triggr快捷手势-Roothide
+
 Package: com.jontelang.snapper3
 Version: 1.2.1
 Architecture: iphoneos-arm64e
