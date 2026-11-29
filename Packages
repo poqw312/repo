@@ -3870,6 +3870,26 @@ Depiction: https://chariz.com/get/zetsu
 Icon: https://img.chariz.cloud/icon/zetsu/icon@3x.png
 Name: Zetsu应用分屏-Roothide
 
+Package: jp.dcsyhi.zetsu
+Version: 1.6.6
+Architecture: iphoneos-arm64e
+Maintainer: Dcsyhi <dcsyhi1998@gmail.com>
+Installed-Size: 15227
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate,firmware (>=15.0),preferenceloader,com.opa334.ccsupport
+Filename: debs/Zetsu_1.6.6_Roothide.deb
+Size: 13158620
+MD5sum: 160cc2cb269368d9cd787fb36514cd3a
+SHA1: 43b32fff07063fb90ddd98ecebc7481292b18c62
+SHA256: 57aa2ddbb873bc733a4b3eb618450e30e582602e7e32c5407e6fa82ef6be93e4
+Section: Tweaks
+Description: iOS15-iOS26上的多任务处理。
+Tag: compatible_min::ios15.0
+Author: Dcsyhi <dcsyhi1998@gmail.com>
+Depiction: https://chariz.com/get/zetsu
+Icon: https://img.chariz.cloud/icon/zetsu/icon@3x.png
+Name: Zetsu应用分屏-Roothide
+
 Package: jp.uzra.aerial
 Version: 4.0
 Architecture: iphoneos-arm64e
@@ -3894,10 +3914,10 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, com.opa334.ccsupport
 Conflicts: xyz.cypwn.aerial
 Filename: debs/Aerial应用分屏_5.1_Roothide.deb
-Size: 14662004
-MD5sum: 13508d265b6845bd8a1a58c95fb97331
-SHA1: e7f68c5047f73402a6b7df7e9d9cc445d6ebac1f
-SHA256: d265bb340b1de6b5ee35bc6bb69bc39b15cae786d83346e75e819107df156de9
+Size: 14662836
+MD5sum: cafbdeffb83685949365eec4f1985a52
+SHA1: ca01add54bbf1f6d83daed8d2580d405cd0b7007
+SHA256: d21b39091996837478acde40c380a7b0aed7a66dda73dd25b4f3fa5ba4f4cb6d
 Section: Tweaks
 Description: 应用分屏插件。主屏幕长按应用在弹出菜单中选择"Open Aerial"选项即可开启分屏模式。
 Author: uz.ra
