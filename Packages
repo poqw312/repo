@@ -606,6 +606,25 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4智能截图-Roothide
 
+Package: com.axs.snapper4
+Version: 5.2.0-67
+Architecture: iphoneos-arm64e
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1712
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
+Filename: debs/Snapper4_5.2.0-67_Roothide.deb
+Size: 394656
+MD5sum: 0049b6340187b63f48a282dd9c28f968
+SHA1: 68dbe0d816e8346356153e29dcac13ccd0b0fc58
+SHA256: ce28db186a158f7c72f1bd9156e1419816ec6c9a69988e1c017975117730397a
+Section: Tweaks
+Description: iOS截图增强插件，支持区域裁剪、标注、翻译、AI服务等。
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Name: Snapper 4智能截图-Roothide
+
 Package: com.axs.zzfilter
 Version: 5.2.0-8
 Architecture: iphoneos-arm64e
