@@ -1045,6 +1045,24 @@ Author: DumpApp
 Icon: file:///Applications/Cydia.app/Sections/Messaging.png
 Name: 锤子助手-Roothide
 
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.6
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 17692
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_2.9.6_Roothide.deb
+Size: 6562284
+MD5sum: 8203dbf9031a17a55e497d17595baa60
+SHA1: be8b315dcd075cbb8c6da4bc7a814bea60d740ac
+SHA256: 466570170931c2da5f1239340ffdf2c50377cec047ba4f8e232e8db7c716b43b
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
 Package: com.flex3.processor
 Version: 1.0-4+debug
 Architecture: iphoneos-arm64e
@@ -2817,52 +2835,6 @@ Icon: https://www.susubaby.top/images/Preferences.png
 Name: NoPreferencesTips隐藏未知部件提示-Roothide
 
 Package: com.tencent.themebox
-Version: 3.0.2
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/微信主题盒子_3.0.2_Roothide.deb
-Size: 8761940
-MD5sum: 2cebbf519d420b7645b307b915ba9f00
-SHA1: 9791d5b52bf224349b27fbfa0b89bf50eeef563f
-SHA256: ca6d559a88125f1aa7435dd25ab65b28a24a77174d9c91cc256dfcc093a40f18
-Section: 微信插件
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子-Roothide
-
-Package: com.tencent.themebox
-Version: 3.0.3
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/微信主题盒子_3.0.3_Roothide.deb
-Size: 9178016
-MD5sum: 11ae4235d7a3b74b709050967cf46136
-SHA1: 0733a3f5e9206b0885f34087b77f7d47c3998435
-SHA256: 19b720e3f27dc52a879c2d3ebaca229891cf3f96ff45aaa729643e3ec737c6a4
-Section: 微信插件
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子-Roothide
-
-Package: com.tencent.themebox
-Version: 3.0.5
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/微信主题盒子_3.0.5_Roothide.deb
-Size: 9402760
-MD5sum: ac4b8c74ec53532cf23030a8bc07c340
-SHA1: c46d4ebc8b433892b376ed4abc93a3539539a0c0
-SHA256: 3416b4a16199c8b34afaa7c854dceb3c2a2d4954bceee9fa3d867660ed168253
-Section: 微信插件
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子-Roothide
-
-Package: com.tencent.themebox
 Version: 3.0.7
 Architecture: iphoneos-arm64e
 Maintainer: admin@25mao.com
@@ -2888,6 +2860,22 @@ Size: 9758364
 MD5sum: 38d160394dbde49f1c39bf23ce452e43
 SHA1: be9a47d32e814559b59b38bdf3f62827b80164a7
 SHA256: e6e4ed0a2d10567c56c4d9314c08bfaf0d4465ff1e9f8999e6d0c80844b0f54c
+Section: 微信插件
+Description: 微信主题盒子。
+Author: Mao
+Name: 主题盒子-Roothide
+Sponsor: admin@25mao.com
+
+Package: com.tencent.themebox
+Version: 3.0.9
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/微信主题盒子_3.0.9_Roothide.deb
+Size: 10035472
+MD5sum: aa409b0f70b0611ab5d500af0376f3ea
+SHA1: 5ee5291a88e63d3ade439af07fa21697b98d0065
+SHA256: 7e123afdee445baab05c0751480f5990ff23b80587c4c2f2edea97c5b49bac17
 Section: 微信插件
 Description: 微信主题盒子。
 Author: Mao
@@ -3102,6 +3090,25 @@ Size: 6873120
 MD5sum: 1bc753e0b5c66f2ef3e3eebe0e62b96e
 SHA1: 57fc20fd55b3c4a9c5b8f6695a1ee65bee211bff
 SHA256: f11bab236ca887a6525e56815ea7145208ebd1696120e95c748c7d587acc4e91
+Section: 抖音插件
+Priority: optional
+Homepage: https://tc.uddz.cc/xuuz
+Description: 显示视频时长进度条，显示作品日期时间归属地，语音消息转发，自定义语音秒数，消息防撤回，显示消息时间，屏蔽在线状态，屏蔽输入状态，猜拳骰子作弊，秒过激励广告，开启无水印保存视频图片，启用自动播放下一条，自定义微透隐藏移除无用项目模块等功能。
+Author: XUUᶻ
+Name: 抖音助手-Roothide
+
+Package: com.xuuz.douyinhelper
+Version: 2.3-4
+Architecture: iphoneos-arm64e
+Maintainer: XUUᶻ
+Installed-Size: 17872
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/抖音助手_2.3-4_Roothide.deb
+Size: 6885128
+MD5sum: ac40a16d6a8905db88918006b1d03b65
+SHA1: 834e9780bcf519dc4e1153e109489d2e032c2beb
+SHA256: a114aebe0f4426cfb9d6af68442804fef0eae41aba1fe0b1be43c2966fbfdb30
 Section: 抖音插件
 Priority: optional
 Homepage: https://tc.uddz.cc/xuuz
