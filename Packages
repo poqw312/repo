@@ -993,6 +993,25 @@ Description: 为应用程序添加触控ID身份验证，就像iOS18中的安全
 Author: MrDeNsor
 Name: LockTouchX应用锁-Roothide
 
+Package: com.doimty.insulation
+Version: 0.1.43.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: debs/insulation解除温控_0.1.43.3_Roothide.deb
+Size: 87284
+MD5sum: 5675ffdb4e76529323b899853bf2d813
+SHA1: d4c342fcfd7970da6dc19a29c84acc2eb3d21fa0
+SHA256: e11f8e941488b93122f2480dbc82922236c7226c40daa0d76f241f3e1badf510
+Section: Tweaks
+Description: 解除温控，全新的UI设计，控制中心增加三种温控模式切换：原生温控、低功耗、全性能
+Author: be-huge & doimty
+Name: insulation解除温控-Roothide
+
 Package: com.doimty.promotion
 Version: 1.0.11
 Architecture: iphoneos-arm64e
