@@ -328,6 +328,23 @@ Description: CallBar iOS 16——悬浮窗口可自定义通话界面，支持�
 Author: 551UK
 Name: CallBar窗口电话-Roothide
 
+Package: com.551uk.callbarios16
+Version: 0.0.81.20.1
+Architecture: iphoneos-arm64e
+Maintainer: 551UK
+Installed-Size: 1148
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/CallBar_0.0.81.20.1_Roothide.deb
+Size: 126948
+MD5sum: 6395ac28ef553a43b1d41a42714e72c5
+SHA1: b85dd7cb1babf0fbec4d98def1f1fd6f79807f77
+SHA256: 2d8efa0d6fb705aec200bfee63fe2225c7c2af0c3152471ba5aa0f8c61feab0e
+Section: Tweaks
+Description: CallBar是一款可自定义的悬浮窗通话界面，支持锁屏和App通话控制、截图、拨号盘、主题以及可选录音。
+Author: 551UK
+Name: CallBar窗口电话-Roothide
+
 Package: com.82flex.singlevpn
 Version: 2.0
 Architecture: iphoneos-arm64e
@@ -688,6 +705,23 @@ Description: 独立设置单个应用程序的音量控制。
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Name: VolumeMixer音量控制-Roothide
+
+Package: com.bvn.niceios.rl
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Nice破解_1.0.0_Roothide.deb
+Size: 31688
+MD5sum: b7c375fe9d2ad6a917a4112c6d4db482
+SHA1: 34638341a9cd59330482a8d81dd2a7481eb235ee
+SHA256: a7d0d92951e65315141831dce4752fadfd3f06f51fa9925ee6ec043ae0b43759
+Section: Tweaks
+Description: 离线授权Nice插件(仅限NiceBarX状态栏、NiceAperture真灵动岛)
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Name: NiceiOS-Roothide
 
 Package: com.c1d3r.pulloverpro
 Version: 2.2.2
@@ -1094,6 +1128,24 @@ Size: 6562284
 MD5sum: 8203dbf9031a17a55e497d17595baa60
 SHA1: be8b315dcd075cbb8c6da4bc7a814bea60d740ac
 SHA256: 466570170931c2da5f1239340ffdf2c50377cec047ba4f8e232e8db7c716b43b
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.7
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 17708
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_2.9.7_Roothide.deb
+Size: 6568796
+MD5sum: e957f88867756429f012927eff542f27
+SHA1: b423fcd5f14c0dcb84d366e4572b79e2053ef156
+SHA256: 917057a3e546b5925c63a45625a07b277d411eada3a87c9d22325ce4354633ac
 Section: 微信插件
 Description: 微信多功能插件，微信净化平替版。
 Author: DumpApp
@@ -1818,6 +1870,25 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/kayoko.png
 Name: Kayoko剪贴板-Roothide
 
+Package: com.mlgm.kayoko
+Version: 5.1.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 3864
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/Kayoko_5.1.2_Roothide.deb
+Size: 814556
+MD5sum: 115ed98ebd4d5503948b741fb864720f
+SHA1: 38a6977bc86ae0fa9b6eca3c5dad7d9507a77b5c
+SHA256: a2db5d164df3e29d2988bcb0fedd43cdfe525468d5f8327eb4883a9e049c5f55
+Section: Tweaks
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+Name: Kayoko剪贴板-Roothide
+
 Package: com.mlgm.pulloverx
 Version: 1.4
 Architecture: iphoneos-arm64e
@@ -2108,6 +2179,23 @@ Section: 美化插件
 Description: iOS26主屏幕图标玻璃效果自定义。安装该插件可能需要卸载或者屏蔽已安装的其他图标主题效果插件。
 Author: ngkhoi
 Name: 26Home主屏图标-Roothide
+
+Package: com.niceios.aperture-roothide
+Version: 1.0.3.6-215
+Architecture: iphoneos-arm64e
+Maintainer: niceios
+Installed-Size: 9052
+Depends: mobilesubstrate,com.niceios.nicehelper-roothide(>=6.9),preferenceloader
+Filename: debs/NiceAperTure_1.0.3.6-215_Roothide.deb
+Size: 2525460
+MD5sum: 6e798e73e3db2cc7e276fc657467f948
+SHA1: 354359e844430f55a166bbfb18812640fc88e8cf
+SHA256: 524892ccb1ca060e8067cce5166b223541a66589326490c8bd842c3487b8ea42
+Section: Tweaks
+Description: NiceAperture是一款真正的灵动岛插件,不止通知上岛.该插件是付费插件。
+Author: niceios
+Name: Nice真灵动岛-Roothide
+Sponsor: niceios
 
 Package: com.niceios.nicebarx16-roothide
 Version: 1.0.1.9-23
