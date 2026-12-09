@@ -3856,10 +3856,10 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, com.opa334.ccsupport
 Conflicts: xyz.cypwn.aerial
 Filename: debs/Aerial应用分屏_5.1_Roothide.deb
-Size: 14662836
-MD5sum: cafbdeffb83685949365eec4f1985a52
-SHA1: ca01add54bbf1f6d83daed8d2580d405cd0b7007
-SHA256: d21b39091996837478acde40c380a7b0aed7a66dda73dd25b4f3fa5ba4f4cb6d
+Size: 14660896
+MD5sum: 607226aa8474d7cfe5e1643c599a85b5
+SHA1: 3a94a6f4efe256616cbcf2f1fa4dd517d697ba83
+SHA256: a7676982b5ca7a0d07e32d138f610bc19ea30f4b648722588cdcb22f1cf635c5
 Section: Tweaks
 Description: 应用分屏插件。主屏幕长按应用在弹出菜单中选择"Open Aerial"选项即可开启分屏模式。
 Author: uz.ra
