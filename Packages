@@ -517,6 +517,22 @@ Description: 插件开关已纳入微信插件管理页面。删除搜索页面�
 Author: Apple
 Name: 微信广告净化助手-Roothide
 
+Package: com.aptzh
+Version: 1.3-3+debug
+Architecture: iphoneos-arm64e
+Maintainer: Custom
+Installed-Size: 240
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/Sileo汉化_1.3-3_Roothide.deb
+Size: 28728
+MD5sum: 8351dcddcf0a937bda8c8885c9a8086a
+SHA1: 27df001a5d704b7a40f0417b434ca114cf640960
+SHA256: 4acb21d1a979c7a6058f6ba963b3aa6580bfa5aa944f90a199bcaa7db351bbee
+Section: Tweaks
+Description: Sileo软件源刷新、dpkg安装日志完整汉化，覆盖全部报错与输出文本
+Author: Custom
+Name: Sileo APT/DPKG-Roothide
+
 Package: com.axs.ahsfilter
 Version: 5.2.0-3
 Architecture: iphoneos-arm64e
@@ -1146,6 +1162,24 @@ Size: 6568796
 MD5sum: e957f88867756429f012927eff542f27
 SHA1: b423fcd5f14c0dcb84d366e4572b79e2053ef156
 SHA256: 917057a3e546b5925c63a45625a07b277d411eada3a87c9d22325ce4354633ac
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.8
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 17744
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_2.9.8_Roothide.deb
+Size: 6581848
+MD5sum: 6cdb8434afe4560d3af8ba7b4b06dde2
+SHA1: a691403b0a4aa0d0253cbf1879db1b5de81a8a60
+SHA256: d10fc7c0155198c046111692c033d5a0e9cc43227fd5e9a6ab5cf22f8f8210fd
 Section: 微信插件
 Description: 微信多功能插件，微信净化平替版。
 Author: DumpApp
