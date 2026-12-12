@@ -435,10 +435,10 @@ Maintainer: HuangBai <QQ:1343309363@qq.com>
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 7.0), mobilesubstrate
 Filename: debs/黄白助手_2.2.1_Roothide.deb
-Size: 7755924
-MD5sum: 7da41a7cba27883d41f0dc95e91e1fae
-SHA1: d01827f4ca924716de3fc752fb7650c5bfdbda08
-SHA256: 162849af3b43ef4439ee4ea7772d0fbeaa284a41841fd758785d78aa4dadf278
+Size: 7789288
+MD5sum: 683d6cb95aa479e339db3cefb44842ed
+SHA1: dad4408f49cf5204eb8cbd3e63f42ef06a7fd50f
+SHA256: 4f0cff629114f5a2679a4ca5809e30cef93d5488e490b7de05cf7bed1f70cdbc
 Section: 微信插件
 Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况Live图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载dylib文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能。
 Author: HuangBai <QQ:1343309363@qq.com>
@@ -1043,6 +1043,22 @@ Description: 为应用程序添加触控ID身份验证，就像iOS18中的安全
 Author: MrDeNsor
 Name: LockTouchX应用锁-Roothide
 
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/Fiona_0.4-4_Roothide.deb
+Size: 5244
+MD5sum: aae6501a2a67913f4837b9d5fafefaaf
+SHA1: 1619c4a349ba409db68d1b33ec3a47b71e944ad1
+SHA256: 18aa51ceecf0481afc4a4cae039871e4d4b69aab7925ec177fc4cc91f06cc147
+Section: Tweaks
+Description: 保持锁屏时Wi‑Fi不断开，并在Wi‑Fi列表里显示弱信号网络（低于 -80 dBm）。还会在最后一个客户端断开后继续保持个人热点开启。无图标无设置，安装后立即生效。
+Author: doimty
+Name: Fiona锁屏WiFi不断连-Roothide
+
 Package: com.doimty.insulation
 Version: 0.1.43.3
 Architecture: iphoneos-arm64e
@@ -1274,6 +1290,21 @@ Size: 3580880
 MD5sum: 7bda3a0e37ce0bcd6a23614119fc1f16
 SHA1: b1cb8987dc45baaa5476ce4b16502f1ad23ba0db
 SHA256: 4a569d48abb0df0ebf5c944b30e4f5cbfd5f82fdb44dcd178366f2c14a10143c
+Section: 微信插件
+Description: 微信插件，好用的分组、首页圆角、消息直达、消息合并、头像时间标签、视频倍数手势、消息超级防撤回、全屏返回手势等超多特色功能。
+Author: huami
+Name: WCPulse-Roothide
+
+Package: com.huami.WCPulse
+Version: 1.8-2
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/微信WCPulse_1.8-2_Roothide.deb
+Size: 2561928
+MD5sum: 0f1628aea5edec132fcdac73681ac633
+SHA1: 18195f51a08297d04f9eb0efe5fe54e1179a9443
+SHA256: c01f3298d4f6b072fe40f19db87197491538b47742a3d10664bee4870109d58d
 Section: 微信插件
 Description: 微信插件，好用的分组、首页圆角、消息直达、消息合并、头像时间标签、视频倍数手势、消息超级防撤回、全屏返回手势等超多特色功能。
 Author: huami
@@ -1736,6 +1767,25 @@ Icon: file:///var/jb/Library/PreferenceBundles/ExactTimeprefs.bundle/ExactTime@3
 Name: ExactTime通知时间-Roothide
 Sileodepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.exacttime/depiction.json
 
+Package: com.leftyfl1p.carbridge13
+Version: 2.1.1
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, com.leftyfl1p.carbridge13
+Filename: debs/CarBridge13_2.1.1_Roothide.deb
+Size: 524216
+MD5sum: 4e3469954de4904f8fa51e7d68ce3625
+SHA1: f707a3b30f48b42021b97a1306334c49ef641757
+SHA256: 34fee00aa3f7d7896e5457fad8a20eb373d24435d5a03523be969531ed9f9e95
+Section: Tweaks
+Description: 在CarPlay中打开任何应用程序！
+Author: leftyfl1p
+Depiction: https://repo.cypwn.xyz/depiction/3701
+Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
+Name: CarBridge汽车互联-Roothide
+
 Package: com.lenglengyu.ghallownetwork-rootless
 Version: 0.0.1
 Architecture: iphoneos-arm64e
@@ -1754,23 +1804,6 @@ Author: lenglengyu
 Depiction: https://repo.lenglengyu.top/packageInfo/ghallownetwork.html
 Name: Allow Network-Roothide
 Sileodepiction: https://repo.lenglengyu.top/packageInfo/ghallownetworksileo
-
-Package: com.local.carbridge17
-Version: 0.7.2
-Architecture: iphoneos-arm64e
-Maintainer: Local Test
-Installed-Size: 204
-Depends: mobilesubstrate, firmware (>= 17.0)
-Conflicts: github.poqw312.carbridge13, com.wkk.carbridge13, xyz.cypwn.carbridge13, com.dao.carbridge13
-Filename: debs/CarBridge17_0.7.2_Roothide.deb
-Size: 444252
-MD5sum: 76fde5ee69f3765775b9c5cc1800e8dd
-SHA1: 1a4d980e5a4481108009ace149d9b77f43ab6c58
-SHA256: 16645672d68920284209a82087e8480731ed03212a2ca38d1bf2f9ee7fd31737
-Section: Tweaks
-Description: 该版本是由AI编译并适配兼容iOS17，威锋锋友"appleid9l886x6"提供分享。
-Author: Local Test
-Name: CarBridge汽车互联-Roothide
 
 Package: com.lxcloud.WCEhance
 Version: 2.0-6
@@ -3454,26 +3487,6 @@ Description: 完全隐藏和密码保护您的应用程序。首次打开插件�
 Author: Jailbreak Tweaker
 Icon: https://repo.cypwn.xyz/packages/AppHide-Rootless/icon.png
 Name: AppHide隐藏应用-Roothide
-
-Package: github.poqw312.carbridge13
-Version: 2.0.15
-Architecture: iphoneos-arm64e
-Maintainer: leftyfl1p
-Installed-Size: 7344
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: debs/Carbridge13_2.0.15_Roothide.deb
-Size: 431480
-MD5sum: 144d0d1e1c684aa2983a2fba43be810d
-SHA1: 145c182e3890a44898dc05f7138c1c2dc9f45517
-SHA256: e7131d11cda0c67d4da1bfe98aa75ba29a8f0031c3dc4b094836671f53656f3f
-Section: Tweaks
-Description: 在CarPlay车载中可以自定义添加任意应用程序！
-Author: leftyfl1p <carbridge@havoc.app>
-Depiction: https://havoc.app/package/carbridge
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Name: CarBridge汽车互联-Roothide
 
 Package: github.poqw312.cocoatop64
 Version: 2.4-1
