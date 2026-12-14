@@ -500,6 +500,24 @@ Description: 微信插件集合体。一个插件基本涵盖了大部分微信�
 Author: AFN Team
 Name: AFN(微信插件)-Roothide
 
+Package: com.afn
+Version: 3.6.5
+Architecture: iphoneos-arm64e
+Maintainer: AFN Team
+Installed-Size: 8044
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.tencent.xin.dkhelper, com.dkjone.dkhelper, com.afn.helper, com.xiaoxin.helper
+Filename: debs/微信AFN_3.6.5_Roothide.deb
+Size: 2771828
+MD5sum: 28b48de71cd1549c1f6470d26ea04ae3
+SHA1: 777d9a0ec7dcf0eab2fee8a2d387e3d02b853db5
+SHA256: 59199ad42fbb2587047aab404989f8b515325673c0084df0fd79874421b8a86b
+Section: 微信插件
+Description: 微信插件集合体。一个插件基本涵盖了大部分微信插件功能。
+Author: AFN Team
+Name: AFN(微信插件)-Roothide
+
 Package: com.apple.wechat.noads
 Version: 1.2.0
 Architecture: iphoneos-arm64e
@@ -1746,6 +1764,25 @@ Description: 截图增强插件。
 Author: Jonathan Winger-lang
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 3智能截图-Roothide
+
+Package: com.junesiphone.designer
+Version: 1.5.5
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Installed-Size: 65586
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/Designer_1.5.5_Roothide.deb
+Size: 12758224
+MD5sum: 2d0427e94b36a5de0d2a188f6dd4165d
+SHA1: eddb6c1d912efa6f3854c74ff864da0c1c542b7b
+SHA256: 30ca6327ad5c456801fcd231a52beddd6514c3227ece62d1dc609d9990217838
+Section: 美化插件
+Description: 锁屏和主屏幕的美化布局。下载主题需提前挂V才能正常加载。
+Author: JunesiPhone <junesgraphics@gmail.com>
+Depiction: https://repo.cypwn.xyz/depiction/3393
+Icon: https://repo.cypwn.xyz/packages/Designer-Rootless/icon.png
+Name: Designer锁屏美化-Roothide
 
 Package: com.lclrc.exacttime
 Version: 2.0.4
