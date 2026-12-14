@@ -2370,6 +2370,24 @@ Description: 高级插件配置器，可单独为每个程序启用/禁用插件
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy屏蔽越狱-Roothide
 
+Package: com.opa334.choicy
+Version: 1.5.5
+Architecture: iphoneos-arm64e
+Maintainer: opa334 <opa334@protonmail.com>
+Installed-Size: 1033
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Filename: debs/Choicy_1.5.5_Roothide.deb
+Size: 170256
+MD5sum: e10b99df588302e79a1ad4e162e5087d
+SHA1: 6fe076777b3c35ed6d9edf0475b07fe617052409
+SHA256: a9f288f42a47c16301ae59a3f8327e09ddf83dfeef3a3f857668070ac7f7239e
+Section: Tweaks
+Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
+Author: opa334 <opa334@protonmail.com>
+Depiction: https://opa334.github.io/depic/Choicy/index.html
+Name: Choicy屏蔽越狱-Roothide
+
 Package: com.opa334.crane
 Version: 1.3.17
 Architecture: iphoneos-arm64e
@@ -3001,6 +3019,22 @@ SHA1: c138779f81efbd4c2fab4c66f89d840b797dc163
 SHA256: 8c224e5e02da052299802cb49c3cac37adfcc64b21114df834db073af312da76
 Section: Tweaks
 Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay
+Author: Sunny-Guo
+Name: Replace5Gᴀ-Roothide
+
+Package: com.sunny-guo.replace5gplus
+Version: 3.0
+Architecture: iphoneos-arm64e
+Maintainer: Sunny-Guo
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/Replace5GᴀPlus_3.0_Roothide.deb
+Size: 4500
+MD5sum: d890a270516cc0cc321711e24332301f
+SHA1: d61aca8a6c3c56f1ce42358bc2606345e0ba20b8
+SHA256: 87c88a32fc3cf8ff1b8dfb8116772b7ec4d631d6a188d2610713de1c156e8a27
+Section: Tweaks
+Description: 1.0版本把状态栏5G+替换成5Gᴀ，2.0版本新增适配CarPlay功能，3.0版本新增CarPlay电池原生数字百分比。
 Author: Sunny-Guo
 Name: Replace5Gᴀ-Roothide
 
