@@ -1860,6 +1860,23 @@ Icon: https://xcimg.szwego.com/img/f71fe4b2/9e32c300-c084-4c77-bbb5-63f1c295d122
 Name: 微信增强-Roothide
 Sileodepiction: https://qaq.040207.xyz/sileo.json
 
+Package: com.m4fn3.k2gecamen
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: mafu
+Installed-Size: 18068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/K2geCamen_1.1.3_Roothide.deb
+Size: 3766012
+MD5sum: 93cd1bf506fdb9e40b380ab9c80ec73d
+SHA1: 7d2cbe980eed6cfe850fcc0ff867d8a3052cfd72
+SHA256: 13da471186ce9614a2ad4d566b2f42244584037d5594552c0473b5f0ff59cde0
+Section: Tweaks
+Description: 轻松在后台拍摄照片、视频和音频。
+Author: mafu
+Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
+Name: K2gecamen隐私相机-Roothide
+
 Package: com.mikey820.pleasedontstopthemusic
 Version: 2.2.0
 Architecture: iphoneos-arm64e
@@ -2866,6 +2883,26 @@ SHA1: 39edbddb90188068e7378a1547bbf207a38898b9
 SHA256: b3b8db802c9f8a0bff5b9561ba2d322882f9ab0e4a9f2e0295e977b3ce46ac37
 Section: 美化插件
 Description: 强大的主题平台，Roothide主题存放路径：jbroot/Library/Themes
+Author: Spark & Dennis D. Bednarz
+Name: SnowBoard主题平台-Roothide
+
+Package: com.spark.snowboard
+Version: 2.0.6
+Architecture: iphoneos-arm64e
+Maintainer: Spark
+Installed-Size: 3925
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Breaks: com.spark.snowboard.effects (<< 2.0.0)
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: debs/SnowBoard主题平台_2.0.6_Roothide.deb
+Size: 1422804
+MD5sum: 5c60c8e202099789afb2f3069020b161
+SHA1: 86fca5836ddc6a1e5bee407fb2d3b94b4f4914ed
+SHA256: fcff1bbd37436e0aa9ba4c111dab459618961377a2eff74c56db37a8467dd8a7
+Section: 美化插件
+Description: SnowBoard是一款强大的主题平台。主题存放路径：jbroot/Library/Themes
 Author: Spark & Dennis D. Bednarz
 Name: SnowBoard主题平台-Roothide
 
@@ -4291,6 +4328,24 @@ Section: Tweaks
 Description: 自动开启低电量模式。
 Author: cheng <autopower@hutao.run>
 Name: AutoPower自动低电-Roothide
+
+Package: run.cheng.autopower
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: cheng <autopower@hutao.run>
+Installed-Size: 204
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 15.0), firmware (<< 27.3.1)
+Conflicts: run.cheng.autopower.debug
+Filename: debs/AutoPower_1.3.2_Roothide.deb
+Size: 26952
+MD5sum: 00f9ce7b81ea58f6802227943e6b9e4a
+SHA1: 8ed9191fb76a077f14cd9b152a14c362ad681237
+SHA256: dc65f72cd836471c50207b09099a896ce4490c0d3a94c28b5f9c258d77e7a537
+Section: Tweaks
+Description: 自动开启低电量模式。
+Author: cheng <autopower@hutao.run>
+Name: AutoPower-Roothide
 
 Package: se.geometric.graphite
 Version: 2.0
