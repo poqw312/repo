@@ -3482,6 +3482,25 @@ Section: 依赖插件
 Priority: standard
 Description: 隐根越狱依赖插件。
 
+Package: dylv.liquidass
+Version: 0.1.1-2b
+Architecture: iphoneos-arm64e
+Maintainer: dylv
+Installed-Size: 8576
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.blurless
+Replaces: dylv.blurless
+Filename: debs/Liquidass_0.1.1-2b_Roothide.deb
+Size: 3703340
+MD5sum: 05eeab2ada32e2ed94469b6a4edb95fb
+SHA1: 43217c7ca80ef95d652e0829dfbc4d01b7da79df
+SHA256: 35ebe8c0016139560abb24000f7756af41c1cbfd03c578efff5f21a7b75aa738
+Section: 美化插件
+Description: 液态玻璃效果。自带汉化文本，第一次打开显示英文可进入插件下滑到底部，找到About-Language选择简体中文即可。此版本是作者原版无修改。
+Author: dylv
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Name: Liquid (Gl)ass液态玻璃-Roothide
+
 Package: ellekit
 Version: 1.2
 Architecture: iphoneos-arm64e
