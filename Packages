@@ -1220,6 +1220,40 @@ Author: DumpApp
 Icon: file:///Applications/Cydia.app/Sections/Messaging.png
 Name: 锤子助手-Roothide
 
+Package: com.dumpapp.wechat-rootless
+Version: 3.0.2
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 18520
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_3.0.2_Roothide.deb
+Size: 6887220
+MD5sum: 0c1d02916c604b96be87d7e318ba22f1
+SHA1: 67ae3e6703d375a4777ce8b77563174cb0634ee6
+SHA256: 9d04213bbad2cd3a96ee4c537f2ef58f3e312619c4728dec9bd98efb6e44f6b2
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
+Package: com.dumpapp.wechat-rootless
+Version: 3.0.4
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 18613
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_3.0.4_Roothide.deb
+Size: 6910944
+MD5sum: 8f7f58b49aaf30ff587fced56be59fbc
+SHA1: d65ceb7a9c04dfa926f8fef26f2a7d3e27a62e8e
+SHA256: f0ecb6ba585bb3f65437db1c61fb9b349ec9c3d0f083787c182393740f9c5c40
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
 Package: com.flex3.processor
 Version: 1.0-4+debug
 Architecture: iphoneos-arm64e
@@ -1914,6 +1948,23 @@ Description: 让你的应用图标在桌面随意摆放。安装后默认生效�
 Author: mikifp
 Icon: https://huayuarc.github.io/icon/Griddy.jpg
 Name: Griddy图标随意摆-Roothide
+
+Package: com.mlgm.filzapatch
+Version: 1.1.5
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 143
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
+Conflicts: roothide.patches.filza
+Filename: debs/FilzaPatch_1.1.5_Roothide.deb
+Size: 8216
+MD5sum: 000b1958bb5e0c8481a9448f8b7b4b8b
+SHA1: 50e03b03b8b3e26040feecac6888b60550930aa3
+SHA256: 29e8a9c48885cd4b707bb04455477bd97adb4c8b9c5afb06d8947dcb35c8f724
+Section: Tweaks
+Description: 为Roothide版Filza增加常用随机路径收藏，将原生Applications和Documents指向越狱根，并注册 filza:// 跳转。
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+Name: Filza Patch-Roothide
 
 Package: com.mlgm.kayoko
 Version: 4.8.1
@@ -3200,40 +3251,22 @@ Author: TIGI Software
 Name: Filza文件管理器-Roothide
 
 Package: com.tigisoftware.filza64bit
-Version: 5.0.1-4
+Version: 5.0.1-8
 Architecture: iphoneos-arm64e
 Maintainer: TIGI Software
-Installed-Size: 32452
-Depends: firmware (>= 15.0)
+Installed-Size: 32536
+Depends: firmware (>= 15.0), com.mlgm.filzapatch
 Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39, com.mlgm.filzapatch
-Filename: debs/Filza_5.0.1-4_Roothide.deb
-Size: 12442832
-MD5sum: 33b41dcdf9aeb60eea0318c1c53cd71e
-SHA1: ef9d3e5f4880df805d0e365a29c2f6cc1fc443aa
-SHA256: 7212600488d30569c84174f94478ad8790032c9134dc98d1f6b5efeb30966df5
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: debs/Filza_5.0.1-8_Roothide.deb
+Size: 12458792
+MD5sum: 8b1a7791d24d357ee901bb01a4a9aac5
+SHA1: 602a7a58ff8cfb4bc91e2f0c47c0de3b0911a13d
+SHA256: ab9b569b0c29a8ee59835d2319e9f569d06a8eba54bb2b1ee6a4fa6c34f7b93b
 Section: Tweaks
-Description: 适用于iPhone、iPad、iPod Touch的文件管理器。支持iOS15+。 此版本是隐根专用版。
+Description: 适用于iPhone、iPad、iPod Touch的文件管理器。支持iOS15+。此版本仅支持64位设备
 Author: TIGI Software
-Name: Filza File Manager文件管理器-Roothide
-
-Package: com.tigisoftware.filza64bit
-Version: 5.0.1-6
-Architecture: iphoneos-arm64e
-Maintainer: TIGI Software
-Installed-Size: 32472
-Depends: firmware (>= 15.0)
-Recommends: zip, tar
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39, com.mlgm.filzapatch
-Filename: debs/Filza_5.0.1-6_Roothide.deb
-Size: 12449944
-MD5sum: b0fc86e9fa13641af419fc5fa5d39b63
-SHA1: 8afafc151726036b1ebec1cf5aaf1cb07ac0cbfa
-SHA256: 22c8c9d9289d79ff72d70fb7611e58b11d7f15c2c19e46b8c0ca880468113c89
-Section: Tweaks
-Description: 适用于iPhone、iPad、iPod Touch的文件管理器。 此版本是隐根专用版。
-Author: TIGI Software
-Name: Filza File Manager文件管理器-Roothide
+Name: Filza文件管理器-Roothide
 
 Package: com.tomaszpoliszuk.applibrarydisabler
 Version: 1.1.1
@@ -3322,6 +3355,24 @@ Section: Tweaks
 Description: 增强iOS原生墓碑机制。通过Jetsam优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。
 Author: colorBlack
 Name: Necromancy-Roothide
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.2
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/MerryChristmas_0.6.2_Roothide.deb
+Size: 179980
+MD5sum: e82b5769783fbf65cdcabdf995be0e19
+SHA1: 6ae3c226d0d214abe340e26aff559a2af6aa5d42
+SHA256: f8cf35387f3769419a458da5a59451b8b5a0d838c4974a7bc6d4ff043f65ed24
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.vita.yuki
 Version: 0.1-0
@@ -3416,6 +3467,23 @@ Description: 显示视频时长进度条，显示作品日期时间归属地，�
 Author: XUUᶻ
 Name: 抖音助手-Roothide
 
+Package: com.zhaoweijian.camerafullscreen
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/CameraFullscreen_1.0.2_Roothide.deb
+Size: 417628
+MD5sum: 09e26a04f77910891f567d382768febf
+SHA1: cc326b4c3d16925e755df883653484e223816f3e
+SHA256: 8910c691bee6178ca4d3207f39b4df562476d8ef408018c84b1907828c74195c
+Section: Tweaks
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机（CameraFullscreen）：让iPhone系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边）
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Name: CameraFullscreen全屏相机-Roothide
+
 Package: com.zooah.debrecords
 Version: 1.2.2
 Architecture: iphoneos-arm64e
@@ -3431,6 +3499,38 @@ Section: Tweaks
 Description: 记录插件的安装、升级、卸载相关信息。可对插件进行备份。记录SpringBoard的重启相关信息、安全模式相关信息、手机重启的相关信息。
 Author: zooah212
 Name: DebRecords插件记录-Roothide
+
+Package: dev.px86.encore-lite
+Version: 0.4.12
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15565
+Depends: firmware (>= 15.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/Encore-Lite_0.4.12_Roothide.deb
+Size: 2724160
+MD5sum: 3d1a43719c1028d898d766b0ba5ca446
+SHA1: 43a43dd33e370d43fb8dbae59acb8f1d3dfc0003
+SHA256: b2fc20803076da80ad47a97c2412e3583932732b860861e3ef4f8121aa17b48b
+Section: Tweaks
+Description: 在iOS16上运行需要iOS17或18的App Store应用程序。像往常一样从App Store获取应用程序。 可在低版本系统上安装高版本应用程序。
+Author: px86
+Name: Encore Lite-Roothide
+
+Package: dev.px86.encore-lite
+Version: 0.4.14
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/Encore-Lite_0.4.14_Roothide.deb
+Size: 2881960
+MD5sum: b20070c4ea5a2417850f2053295624f4
+SHA1: 64d787baa7843ae2416bf85777b8960d75df076a
+SHA256: a0922d990e21e4381ed1139da5587aa070d90af90fc244b43dfe525d38c2e315
+Section: Tweaks
+Description: 在iOS16上运行需要iOS17或18的App Store应用程序。像往常一样从App Store获取应用程序。Encore Lite允许iOS16安装它，然后在手机上调整它，让它打开。这在每次之后都需要一点时间安装或更新，然后打开应用程序。不是每个应用程序都能正常使用。
+Author: px86
+Name: Encore Lite-Roothide
 
 Package: dev.theos.orion14
 Version: 1.0.1-3+debug
@@ -4297,6 +4397,25 @@ SHA256: dd75e3085b0aa10fd1a17f3f38ac96bd4cfeafa3a69e77a7171637b79b3c9102
 Section: 依赖插件
 Priority: optional
 Description: 隐根越狱依赖插件。
+
+Package: roothide.patches.filza
+Version: 0.6-1
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 284
+Depends: com.roothide.patchloader
+Recommends: com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+Conflicts: com.tigisoftware.filza64bit(>> 4.0.1-4~roothide), com.tigisoftware.filza64bit(<< 4.0.1-4~roothide)
+Provides: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+Filename: debs/FilzaPatches_0.6-1_Roothide.deb
+Size: 34200
+MD5sum: f4320a60cda827a3cdadb7ab3569045e
+SHA1: 3f6a06836c61bd27fb48e58faf9d9a57f84b6a0c
+SHA256: 259d3a3551fd848551841981f60e33a5a57857ef62b451d3682cea70fe88c003
+Section: Tweaks
+Description: Filza文件管理器补丁，增加隐根路径。
+Author: roothide
+Name: Filza Patches-Roothide
 
 Package: rootless-compat
 Version: 2.0
