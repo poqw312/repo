@@ -446,6 +446,24 @@ Dev: HuangBai
 Name: 黄白助手-Roothide
 Sponsor: Mao
 
+Package: com.HBWechatHelper.ailun
+Version: 2.2.2
+Architecture: iphoneos-arm64e
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Installed-Size: 30338
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: debs/黄白助手_2.2.2_Roothide.deb
+Size: 8335176
+MD5sum: 4511a564f4098678c9f3fbe99d9631c2
+SHA1: a35c8aec285703ade6b3b7d6de36085b9eed015e
+SHA256: 6db378ace385f061cbc8b7b6554ad79d49fb3c5f3c171a158d4199851ba3112c
+Section: 微信插件
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况Live图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载dylib文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能。
+Author: HuangBai <QQ:1343309363@qq.com>
+Dev: HuangBai
+Name: 黄白助手-Roothide
+Sponsor: Mao
+
 Package: com.afn
 Version: 3.6.1
 Architecture: iphoneos-arm64e
@@ -3233,6 +3251,22 @@ Author: Mao
 Name: 主题盒子-Roothide
 Sponsor: admin@25mao.com
 
+Package: com.tencent.themebox
+Version: 3.1.1
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/微信主题盒子_3.1.1_Roothide.deb
+Size: 11258268
+MD5sum: cadf259272ce66d7356b87665c838fb5
+SHA1: e3ef519606f8c1c5126f90da16c9a999009fcafa
+SHA256: ea3b6ff90c6be5e5489f1f60222ad445137d510252dd0d7252084111a00a90be
+Section: 微信插件
+Description: 微信主题盒子。
+Author: Mao
+Name: 主题盒子-Roothide
+Sponsor: admin@25mao.com
+
 Package: com.tigisoftware.filza64bit
 Version: 4.0.1-4~roothide
 Architecture: iphoneos-arm64e
@@ -3529,6 +3563,24 @@ SHA1: 64d787baa7843ae2416bf85777b8960d75df076a
 SHA256: a0922d990e21e4381ed1139da5587aa070d90af90fc244b43dfe525d38c2e315
 Section: Tweaks
 Description: 在iOS16上运行需要iOS17或18的App Store应用程序。像往常一样从App Store获取应用程序。Encore Lite允许iOS16安装它，然后在手机上调整它，让它打开。这在每次之后都需要一点时间安装或更新，然后打开应用程序。不是每个应用程序都能正常使用。
+Author: px86
+Name: Encore Lite-Roothide
+
+Package: dev.px86.encore-lite
+Version: 0.5.6
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/Encore-Lite_0.5.6_Roothide.deb
+Size: 5260324
+MD5sum: 2c2e01187677f830cba845a27be74010
+SHA1: f115f6e619699789a63f2724633903c280d2eba6
+SHA256: 8e3228f529fe761d967efacf56a09fd8de95b1692d39e387d6863f6a7b10c247
+Section: Tweaks
+Description: 运行需要较新iOS版本的App Store应用，最高支持iOS 18。像往常一样从App Store获取应用。Encore Lite可让iPhone安装该应用，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用都能正常运行。
 Author: px86
 Name: Encore Lite-Roothide
 
