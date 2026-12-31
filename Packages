@@ -1684,6 +1684,23 @@ Description: 支持录屏/截图套壳，水印以及区域截图、长截图、
 Author: iosdump
 Name: SHELLX套壳截图-Roothide
 
+Package: com.iosdump.shellx
+Version: 12.0
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 11756
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/ShellX_12.0_Roothide.deb
+Size: 3062672
+MD5sum: 0ec90b0339b1743323a2797f7db5a53f
+SHA1: 7e802aa668fec4b7236a02f75b16f54555d1d449
+SHA256: 8f53bed3a52b997cddc92021db7bcb1e6fe2a3247a86c4faf11f5432abd9e0b6
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX套壳截图-Roothide
+
 Package: com.iosdump.trollcmtweak
 Version: 1.1.7
 Architecture: iphoneos-arm64e
@@ -3599,6 +3616,24 @@ SHA1: d49d4fd62e43f9a9ac09107c28c235372d801b54
 SHA256: 76a091c8d2055f77c45218b3504b51272a5742b5b73f4250c294e47aaa74dcb8
 Section: Tweaks
 Description: 运行需要更新版iOS的App Store应用，最高支持iOS 27。像往常一样从App Store获取应用。Encore Lite可让iPhone安装该应用，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用有效。
+Author: px86
+Name: Encore Lite-Roothide
+
+Package: dev.px86.encore-lite
+Version: 0.6.8
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78877
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/Encore-Lite_0.6.8_Roothide.deb
+Size: 11973428
+MD5sum: 999a8054a4260076ccea01d883145361
+SHA1: 8b2e8d191832fb9b157d299b2081a8a945734831
+SHA256: 3bc9c8ec6801c8609bdb445b80e72539f63484e25f8edf5b2b609e5d6967833f
+Section: Tweaks
+Description: 运行需要更新版iOS的App Store应用，最高支持iOS 27。像往常一样从App Store获取应用。Encore Lite可让你的iPhone安装该应用，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用都能正常运行。
 Author: px86
 Name: Encore Lite-Roothide
 
