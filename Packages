@@ -1272,6 +1272,23 @@ Author: DumpApp
 Icon: file:///Applications/Cydia.app/Sections/Messaging.png
 Name: 锤子助手-Roothide
 
+Package: com.dumpapp.wechat-rootless
+Version: 3.0.6
+Architecture: iphoneos-arm64e
+Maintainer: DumpApp
+Installed-Size: 18648
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/锤子助手_3.0.6_Roothide.deb
+Size: 6921744
+MD5sum: 41f36f0a68e0bbd7aadbb973fbe8296f
+SHA1: 8ef292f81ff777e98cbaeb581124bd67c52c7ea7
+SHA256: 2cf634345e8f57f274e71c3cdbe37c221d27c20400b06667899dcef7d282c7bf
+Section: 微信插件
+Description: 微信多功能插件，微信净化平替版。
+Author: DumpApp
+Icon: file:///Applications/Cydia.app/Sections/Messaging.png
+Name: 锤子助手-Roothide
+
 Package: com.flex3.processor
 Version: 1.0-4+debug
 Architecture: iphoneos-arm64e
@@ -2886,6 +2903,25 @@ Depiction: https://chariz.com/get/cylinder-reborn
 Icon: https://img.chariz.cloud/icon/cylinder-reborn/icon@3x.png
 Name: Cylinder Reborn翻页特效-Roothide
 
+Package: com.ryannair05.cylinder
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 1276
+Depends: firmware (>= 11.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Filename: debs/Cylinder翻页特效_1.2.1_Roothide.deb
+Size: 288264
+MD5sum: b55a3ef2a996e9b13be1dd5c8112a6a8
+SHA1: 6e00fc82824eee4b7d1ab05ffc8a3466a71bff26
+SHA256: 015fe85dbb8899a06fac0372f610f7fcb42534fcbfae3b6d8852e98c9dda6a82
+Section: Tweaks
+Description: 酷炫的主屏幕应用图标翻页特效。
+Tag: compatible_min::ios11.0
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Depiction: https://chariz.com/get/cylinder-reborn
+Icon: https://img.chariz.cloud/icon/cylinder-reborn/icon@3x.png
+Name: Cylinder Reborn翻页特效-Roothide
+
 Package: com.sini921.atria
 Version: 1.4.1-6
 Architecture: iphoneos-arm64e
@@ -3598,6 +3634,24 @@ SHA1: f115f6e619699789a63f2724633903c280d2eba6
 SHA256: 8e3228f529fe761d967efacf56a09fd8de95b1692d39e387d6863f6a7b10c247
 Section: Tweaks
 Description: 运行需要较新iOS版本的App Store应用，最高支持iOS 18。像往常一样从App Store获取应用。Encore Lite可让iPhone安装该应用，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用都能正常运行。
+Author: px86
+Name: Encore Lite-Roothide
+
+Package: dev.px86.encore-lite
+Version: 0.6.14
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 86032
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/Encore-Lite_0.6.14_Roothide.deb
+Size: 16190608
+MD5sum: 1513ef1f9b435a680c18840203e78916
+SHA1: ce4709f2724d2c3ca56661154545a43eb002ac68
+SHA256: 5787184f4c0134e52a89a67c2b2f503c326cb115b4f6105fc96e6e8f4500b6f8
+Section: Tweaks
+Description: 运行需要更新版iOS的App Store应用，最高支持iOS27。像往常一样从App Store获取应用。Encore Lite可让你的iPhone安装它，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用有效。
 Author: px86
 Name: Encore Lite-Roothide
 
