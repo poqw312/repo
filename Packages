@@ -1898,14 +1898,13 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
 Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, com.leftyfl1p.carbridge13
 Filename: debs/CarBridge13_2.1.1_Roothide.deb
-Size: 524216
-MD5sum: 4e3469954de4904f8fa51e7d68ce3625
-SHA1: f707a3b30f48b42021b97a1306334c49ef641757
-SHA256: 34fee00aa3f7d7896e5457fad8a20eb373d24435d5a03523be969531ed9f9e95
+Size: 523656
+MD5sum: 58f87192aba11c086c4fe7b71f03c422
+SHA1: b2bb51cbba71c90ca9dbb6369c2fd9e7eba610e4
+SHA256: 4ec93a1c73b76364ac7bd96cdbda7a70eae63d3636cf5fcdcd289aa1f19de0c6
 Section: Tweaks
 Description: 在CarPlay中打开任何应用程序！
 Author: leftyfl1p
-Depiction: https://repo.cypwn.xyz/depiction/3701
 Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
 Name: CarBridge汽车互联-Roothide
 
@@ -2494,23 +2493,6 @@ Name: CCSupport
 Sileodepiction: https://cydia.ichitaso.com/depiction/ccsupport.json
 
 Package: com.opa334.choicy
-Version: 1.5.3-3
-Architecture: iphoneos-arm64e
-Maintainer: opa334 <opa334@protonmail.com>
-Installed-Size: 1056
-Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
-Conflicts: com.dao.choicy
-Filename: debs/Choicy_1.5.3-3_Roothide.deb
-Size: 161916
-MD5sum: b4d7b56c2acf7246cc3d9b4fcf7ee8bf
-SHA1: 33c68e2fc387858c35d672a7592abb65b3d893c9
-SHA256: 98bfd97d0df8d842b110fd5d3c3aae8617c01ac31fdc37b40445d697c3dde661
-Section: Tweaks
-Description: 高级插件配置器，可单独为每个程序启用/禁用插件等。
-Author: opa334 <opa334@protonmail.com>
-Name: Choicy屏蔽越狱-Roothide
-
-Package: com.opa334.choicy
 Version: 1.5.4-2
 Architecture: iphoneos-arm64e
 Maintainer: opa334 <opa334@protonmail.com>
@@ -2828,6 +2810,24 @@ Author: 热心网友
 Dev: 君临
 Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
 Name: WCRefine(微信插件)-Roothide
+
+Package: com.roothide.manager
+Version: 1.4.2
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 528
+Depends: firmware (>= 15.0)
+Filename: debs/黑名单Manager_1.4.2_Roothide.deb
+Size: 301520
+MD5sum: 7f144b05c9bfeac3484c15138b3ec8e6
+SHA1: a714500ba146ba32f042e99e00791dc4b689da99
+SHA256: acd8d36663d701e2ec165956c43ea27c149e573058af75397851bab6f865a155
+Section: Tweaks
+Description: 隐根黑名单。深度屏蔽越狱检测。
+Author: roothide
+Depiction: https://github.com/roothide/RootHideManagerApp
+Name: RootHide Manager
+Support: https://github.com/roothide/RootHideManagerApp
 
 Package: com.roothide.patcher
 Version: 2.1.5
@@ -3568,6 +3568,24 @@ Section: Tweaks
 Homepage: https://github.com/zhaoweijian0403/zhaoweijian
 Description: 全屏相机（CameraFullscreen）：让iPhone系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边）
 Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Name: CameraFullscreen全屏相机-Roothide
+
+Package: com.zhaoweijian.camerafullscreen
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/CameraFullScreen_1.0.3_Roothide.deb
+Size: 438644
+MD5sum: 8dd6af38c520a27e33ed5ea67d763fd2
+SHA1: 8276616de5d5556374605d9dca65fa6b5b8883ec
+SHA256: 8759ede6079ca979cd7fbc822bb39fbcdf55bda37da8bffbf7466f14180cc5f1
+Section: Tweaks
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优(CameraFullscreen)：让iPhone系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），可关闭拍照快门声与录像开始/结束提示音。
+Author: 赵伟建 <119295327@qq.com>
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
 Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
 Name: CameraFullscreen全屏相机-Roothide
 
@@ -4603,6 +4621,22 @@ Size: 42288
 MD5sum: cfe83ce9b1e49cf12c51356658661cc8
 SHA1: 0d93fc933fe03bff8a99c3e198d48734a8895df4
 SHA256: 5ce8459ce9b3465e63165fe0dabd702229d9245d7e3a10e212301bff6f437f3c
+Section: 依赖插件
+Description: 隐根越狱依赖插件。无根调整的兼容层。
+Author: roothide
+Name: rootless-compat
+
+Package: rootless-compat
+Version: 2.0.2
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 316
+Depends: com.roothide.patchloader(>= 0.0.4)
+Filename: debs/依赖compat_2.0.2_Roothide.deb
+Size: 43616
+MD5sum: d3e59b435eff1519f372f76b45fb5faf
+SHA1: c158de90b54c425f10e8f2875b920f8df43a3445
+SHA256: 86811c8a25c32cf6b12f420ad36916f42d96aa39b0f297db25387d5f5cbb7a75
 Section: 依赖插件
 Description: 隐根越狱依赖插件。无根调整的兼容层。
 Author: roothide
